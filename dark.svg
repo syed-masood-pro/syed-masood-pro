@@ -303,12 +303,9 @@
         <animate attributeName="opacity" values="0;1" begin="0.95s" dur="0.45s" fill="freeze" />
       </g>
 
-      <rect x="498" y="532" width="632" height="36" rx="8" fill="#030712" fill-opacity="0.65" stroke="#1E293B" stroke-width="1" />
-      <text x="516" y="554" fill="#94A3B8" font-size="11.5" class="mono">github.com/syed-masood-pro</text>
-      <text x="726" y="554" fill="#475569" font-size="11.5" class="mono">·</text>
-      <text x="742" y="554" fill="#94A3B8" font-size="11.5" class="mono">linkedin.com/in/syed-masood-pro</text>
-      <text x="974" y="554" fill="#475569" font-size="11.5" class="mono">·</text>
-      <text x="990" y="554" fill="#22D3EE" font-size="11.5" class="mono">syedmasood.pro@gmail.com</text>
+        <rect x="498" y="532" width="632" height="36" rx="8" fill="#030712" fill-opacity="0.65" stroke="#1E293B" stroke-width="1"/>
+      <text x="814" y="554" text-anchor="middle" font-size="11" class="mono"><tspan fill="#94A3B8">github.com/syed-masood-pro</tspan><tspan fill="#475569"> · </tspan><tspan fill="#94A3B8">linkedin.com/in/syed-masood-pro</tspan><tspan fill="#475569"> · </tspan><tspan fill="#22D3EE">syedmasood.pro@gmail.com</tspan></text>
+
     </g>
   </g>
 </svg>
