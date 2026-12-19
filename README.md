@@ -20,20 +20,20 @@
 
 ### Focus
 
-AI Engineer with 1.5+ years of experience building production LLM applications, hybrid RAG pipelines, and document intelligence systems on AWS and Azure. I focus on first-principles ML engineering—combining transformer internals in PyTorch with production safeguards like citation validation, semantic caching, and automated RAG evaluation.
+AI Engineer with 1.5+ years of experience at Cognizant across GenAI and full-stack engineering, building production LLM applications for healthcare on AWS and Azure. Specialized in hybrid RAG architectures, document intelligence, and first-principles ML engineering—combining transformer internals in PyTorch with production safeguards like citation validation, retrieval evaluation, and semantic caching.
 
 ---
 
-### Open-Source Highlights
+### Featured Engineering Projects
+
+- **GPT-2 Medium (355M) from Scratch & SFT** — 24-layer GPT-2 Medium transformer implemented from scratch in PyTorch (16-head causal attention, 1,024-dim embeddings, Pre-Norm, GELU) with OpenAI pretrained weight mapping, top-k sampling for inference, and supervised fine-tuning on 1,100 instruction pairs (validation loss reduced from `3.76` to `0.678` over 3 epochs).  
+  `PyTorch` · `tiktoken` · `NumPy`
 
 - **Multimodal Visual-RAG** — Layout-aware PDF retrieval engine with vision-LLM OCR fallback, bounding-box citation highlights, two-pass grounding checks, confidence-based model escalation, and SSE streaming.  
   `Python` · `PyMuPDF` · `Pinecone` · `SQLite BM25` · `Groq` · `SSE`
 
-- **Corrective RAG (CRAG)** — Hybrid retrieval pipeline combining Pinecone dense search, SQLite BM25, Reciprocal Rank Fusion (RRF), and cross-encoder reranking, backed by a Valkey semantic cache and Tavily web search fallback for low-confidence retrievals.  
+- **Corrective RAG (CRAG)** — Hybrid retrieval pipeline combining Pinecone dense search, SQLite BM25, Reciprocal Rank Fusion (RRF), and cross-encoder reranking, paired with a Valkey semantic cache and conditional Tavily web fallback when retrieved context confidence is low.  
   `FastAPI` · `Pinecone` · `SQLite BM25` · `Cross-Encoder` · `Valkey` · `Tavily`
-
-- **GPT-2 Medium (355M) from Scratch & SFT** — 24-layer GPT-2 Medium transformer implemented from scratch in PyTorch (16-head causal attention, 1,024-dim embeddings, Pre-Norm, GELU, top-k sampling) with OpenAI pretrained weight mapping and supervised fine-tuning on 1,100 instruction pairs (validation loss reduced from `3.76` to `0.678` over 3 epochs).  
-  `PyTorch` · `tiktoken` · `NumPy`
 
 ---
 
