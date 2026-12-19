@@ -99,12 +99,8 @@
       <text x="240" y="494" text-anchor="middle" fill="#0F172A" font-size="20" class="title">AI Engineer</text>
       <text x="240" y="518" text-anchor="middle" fill="#475569" font-size="11.5" class="mono">Programmer Analyst @ Cognizant</text>
 
-      <rect x="64" y="538" width="352" height="32" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
-      <text x="80" y="558" fill="#059669" font-size="12" class="mono">~/syed-masood-pro $</text>
-      <text x="226" y="558" fill="#0F172A" font-size="12" class="mono">build --ship</text>
-      <rect x="318" y="547" width="7" height="14" fill="#2563EB">
-        <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" />
-      </rect>
+      <rect x="64" y="538" width="352" height="32" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="80" y="558" font-size="12" class="mono"><tspan fill="#059669">~/syed-masood-pro $</tspan><tspan fill="#0F172A"> build --ship </tspan><tspan fill="#2563EB">█<animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></tspan></text>
     </g>
 
     
